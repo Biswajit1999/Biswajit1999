@@ -12,7 +12,9 @@ test('committed profile evidence satisfies the schema contract', () => {
 });
 
 test('generated Markdown, CSV and SVG are current', () => {
-  for (const [file, content] of outputs(loadEvidence())) assert.equal(fs.readFileSync(file, 'utf8'), content, path.relative(ROOT, file));
+  for (const [file, content] of outputs(loadEvidence())) {
+    assert.equal(fs.readFileSync(file, 'utf8').replaceAll('\r\n', '\n'), content, path.relative(ROOT, file));
+  }
 });
 
 test('every routed record has one matching versioned release', () => {

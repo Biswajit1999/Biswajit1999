@@ -43,6 +43,16 @@ I'm a **Visiting Researcher at the University of Hertfordshire**, with an **MSc 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/archive-3026/search-for-earth.jpg"><img src="./assets/archive-3026/search-for-earth.gif" width="82%" alt="Conceptual rear-view silhouette of a researcher wearing glasses, watching a distant planet as a holographic scan sweeps across it."></picture></p>
 
 My long-term interest is in connecting the instruments that measure starlight with the scientific methods that turn those measurements into evidence about other worlds. I want to contribute to more reliable detection and characterisation of exoplanets, particularly through precision spectroscopy, instrument development and observational data analysis.
+### Research gateways
+
+These are the stable live entry points to the projects I most actively develop and maintain:
+
+- **[Finding Earth 2.0 in Distant Worlds](https://biswajit1999.github.io/finding-earth-2/)** — a reproducible search for Earth-like exoplanets across public catalogues, with habitable-zone models, uncertainty propagation, and selection-aware population inference.
+- **[EPRV Spectrograph Landscape](https://biswajit1999.github.io/eprv-spectrograph-landscape/)** — a source-audited atlas of extreme-precision radial-velocity spectrographs, calibration systems, stability measurements, and operational context.
+- **[Adjacent Atlas — Interactive 3D Research Atlas](https://biswajit1999.github.io/adjacent-atlas/)** — a three-dimensional research knowledge graph built from public code and literature signals with a transparent adjacency score.
+- **[Hyperdimensional Atlas](https://biswajit1999.github.io/hyperdimensional-atlas/)** — an interactive visual laboratory for constructing and projecting hypercubes from 0D to 50D.
+- **[AstroBis Astronomy Platform](https://biswajit1999.github.io/AstroBis/)** — a browser-native observatory spanning Solar System scale, Mars, orbital traffic, exoplanets, and stellar atlases.
+- **[Complete research software index](https://biswajit1999.github.io/Biswajit_Jana.github.io/research-index.html)** — the automatically refreshed, crawlable catalog of every public repository and linked project site.
 
 ### Signal Lab
 
